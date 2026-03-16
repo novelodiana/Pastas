@@ -1,0 +1,169 @@
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background:#f4f4f4;
+}
+
+.contenedor{
+display:flex;
+height:100vh;
+}
+
+/* LADO IZQUIERDO */
+
+.izquierda{
+width:50%;
+background:white;
+text-align:center;
+padding:30px;
+}
+
+.logo h1{
+color:#5b5b7a;
+margin:0;
+font-size:36px;
+}
+
+.logo p{
+color:#777;
+margin-bottom:20px;
+}
+
+.imagen-pasta{
+width:90%;
+border-radius:10px;
+}
+
+/* LADO DERECHO */
+
+.derecha{
+width:50%;
+background:#eeeeee;
+text-align:center;
+padding:30px;
+}
+
+.derecha h2{
+font-family:cursive;
+color:#8b3a3a;
+margin-bottom:10px;
+}
+
+.derecha h3{
+margin-top:10px;
+}
+
+/* IMAGENES DE PASTA */
+
+.pastas{
+display:flex;
+justify-content:center;
+gap:15px;
+margin-top:15px;
+margin-bottom:10px;
+}
+
+.pasta{
+position:relative;
+cursor:pointer;
+}
+
+.pasta input{
+display:none;
+}
+
+.pasta img{
+width:120px;
+border-radius:6px;
+border:3px solid transparent;
+transition:0.3s;
+}
+
+/* efecto cuando pasa el mouse */
+
+.pasta:hover img{
+transform:scale(1.05);
+}
+
+/* cuando seleccionas una pasta */
+
+.pasta input:checked + img{
+border:4px solid #8b3a3a;
+box-shadow:0px 0px 10px rgba(0,0,0,0.4);
+}
+
+/* nombre de la pasta */
+
+.pasta span{
+position:absolute;
+bottom:10px;
+left:10px;
+font-size:20px;
+font-weight:bold;
+font-family:cursive;
+}
+
+/* colores */
+
+.alfredo{
+color:yellow;
+}
+
+.pesto{
+color:limegreen;
+}
+
+.putanesca{
+color:red;
+}
+
+/* PRECIO */
+
+.precio{
+font-weight:bold;
+color:#8b3a3a;
+margin-top:10px;
+}
+
+/* FORMULARIO */
+
+form{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+select{
+width:150px;
+padding:5px;
+margin-bottom:10px;
+}
+
+label{
+margin-top:10px;
+font-weight:bold;
+}
+
+input{
+width:200px;
+padding:6px;
+margin-top:5px;
+border:1px solid #ccc;
+border-radius:4px;
+}
+
+/* BOTON */
+
+button{
+margin-top:15px;
+padding:8px 15px;
+background:#8b3a3a;
+color:white;
+border:none;
+border-radius:4px;
+cursor:pointer;
+}
+
+button:hover{
+background:#6d2c2c;
+}
